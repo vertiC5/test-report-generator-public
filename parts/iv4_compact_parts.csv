@@ -1,0 +1,64 @@
+Part Number,Category,Description,Display Name,Index
+IV4-G400CA,Sensor Head & Controller,Compact Narrow FOV Model (Colour),Sensor Head,
+IV4-G400MA,Sensor Head & Controller,Compact Narrow FOV Model (Monochrome),Sensor Head,
+IV4-G500CA,Sensor Head & Controller,Compact Standard FOV Model (Colour),Sensor Head,
+IV4-G500MA,Sensor Head & Controller,Compact Standard FOV Model (Monochrome),Sensor Head,
+IV4-G600CA,Sensor Head & Controller,Compact Wide FOV Model (Colour),Sensor Head,
+IV4-G600MA,Sensor Head & Controller,Compact Wide FOV Model (Monochrome),Sensor Head,
+IV4-G120,Sensor Head & Controller,Controller,Controller,9
+OP-88648,Sensor Head Cable,Sensor head cable (2 m),Sensor Cable (2m),"0,1"
+OP-88649,Sensor Head Cable,Sensor head cable (5 m),Sensor Cable (5m),"0,2"
+OP-88650,Sensor Head Cable,Sensor head cable (10 m),Sensor Cable (10m),"0,3"
+OP-88965,Sensor Head Cable,Sensor head cable (20 m),Sensor Cable (20m),"0,4"
+OP-88962,Sensor Head Cable,Hi-flex robotic cable (2 m),Robotic Cable (2m),"5,6"
+OP-88963,Sensor Head Cable,Hi-flex robotic cable (5 m),Robotic Cable (5m),"5,7"
+OP-88964,Sensor Head Cable,Hi-flex robotic cable (10 m),Robotic Cable (10m),"5,8"
+OP-88835,Network Cable,Ethernet cable M12(X) 8-pin-RJ45 (2 m),CP Ethernet Cable (2m),"11,12"
+OP-88836,Network Cable,Ethernet cable M12(X) 8-pin-RJ45 (5 m),CP Ethernet Cable (5m),"11,13"
+OP-88837,Network Cable,Ethernet cable M12(X) 8-pin-RJ45 (10 m),CP Ethernet Cable (10m),"11,14"
+OP-88838,Network Cable,Ethernet cable M12(X) 8-pin-RJ45 (20 m),CP Ethernet Cable (20m),"11,15"
+OP-87950,Network Cable,LAN cable RJ45-RJ45 (1 m),LAN Cable (1m),"16,17"
+OP-87951,Network Cable,LAN cable RJ45-RJ45 (3 m),LAN Cable (3m),"16,18"
+OP-87952,Network Cable,LAN cable RJ45-RJ45 (5 m),LAN Cable (5m),"16,19"
+OP-87953,Network Cable,LAN cable RJ45-RJ45 (10 m),LAN Cable (10m),"16,20"
+IV4-CP70,Display Related,Control panel,Control Panel,22
+OP-87443,Display Related,Display panel cable (2 m),CP Cable (2m),"23,24"
+OP-87444,Display Related,Display panel cable (5 m),CP Cable (5m),"23,25"
+OP-87445,Display Related,Display panel cable (10 m),CP Cable (10m),"23,26"
+IV4-DU10,Display Related,Display expansion unit,Disp. Expansion Unit,29
+OP-88917,Display Related,VESA mount adapter,VESA Mount Adapter,30
+OP-66842,Display Related,RGB monitor cable (3 m),RGB Cable (3m),"32,33"
+OP-87055,Display Related,RGB monitor cable (10 m),RGB Cable (10m),"32,34"
+OP-88914,Display Related,Wall-mounted adapter (main unit accessory),CP Wall Mount Adapter,"69,70"
+OP-88915,Display Related,Control Panel Mounting Adapter,CP Mounting Adapter,"69,71"
+OP-88352,Display Related,Stylus (main unit accessory),CP Stylus,"69,72"
+IV4-LG4C,Attachment,External Lighting Unit (for IV4-G400CA),External Lighting,"42,43,44"
+IV4-LG4M,Attachment,External Lighting Unit (for IV4-G400MA),External Lighting,"42,43,45"
+IV4-LG5C,Attachment,External Lighting Unit (for IV4-G500CA),External Lighting,"42,43,46"
+IV4-LG5M,Attachment,External Lighting Unit (for IV4-G500MA),External Lighting,"42,43,47"
+IV4-LG6C,Attachment,External Lighting Unit (for IV4-G600CA),External Lighting,"42,43,48"
+IV4-LG6M,Attachment,External Lighting Unit (for IV4-G600MA),External Lighting,"42,43,49"
+OP-88642,Attachment,Polarising filter for sensor head colour,Polariser (Colour),"42,50,51"
+OP-88643,Attachment,Polarising filter for sensor head monochrome,Polariser (Mono),"42,50,52"
+OP-88909,Attachment,Magnifying lens attachment (for standard model),Magnifying Lens,"42,53"
+OP-88646,Attachment,Polarising filter for external light unit colour,Polariser (External Colour),"42,54,55"
+OP-88647,Attachment,Polarising filter for external light unit monochrome,Polariser (External Mono),"42,54,56"
+IV2-GD10,Attachment,Large Dome,Large Dome,"42,57"
+IV2-GD05,Attachment,Small Dome,Small Dome,"42,58"
+DL-DN1,Communication Unit,DeviceNet communication unit,DeviceNet Comm Unit,"35,36"
+DL-CL1,Communication Unit,CC-Link V2 communication unit,CC-Link V2 Comm Unit,"35,37"
+DL-PD1,Communication Unit,PROFIBUS communication unit,PROFIBUS Comm Unit,"35,38"
+DL-EC1A,Communication Unit,EtherCAT communication unit,EtherCAT Comm Unit,"35,39"
+DL-RS1A,Communication Unit,RS-232C communication unit,RS-232C Comm Unit,"35,40"
+IV4-GCU1,Communication Unit,Separate communication unit,Separate Comm Unit,"35,41"
+OP-87908,Mounting Bracket,Vertical mounting bracket (head only),Mounting Bracket,"59,60"
+OP-87909,Mounting Bracket,Rear mounting bracket (head only),Mounting Bracket,"59,61"
+OP-87910,Mounting Bracket,Adjustable bracket (head only),Mounting Bracket,"59,62"
+OP-88638,Mounting Bracket,2-axis adjustment mounting bracket (for external light unit),Mounting Bracket,"63,64"
+OP-88639,Mounting Bracket,Adjustable bracket (for external light unit),Mounting Bracket,"63,65"
+OP-88911,Mounting Bracket,Common mounting bracket (for external light unit),Mounting Bracket,"63,66"
+OP-88997,Mounting Bracket,MK Mounting Bracket,Mounting Bracket,"67,68"
+CA-MSD32G,Other,Micro SD card (32 GB),SD Card,10
+IV-H1SN,Other,PC connection software,PC Software,21
+OP-87502,Other,USB memory stick (1 GB),USB Stick,27
+OP-88766,Other,AC adapter,AC Adapter,31

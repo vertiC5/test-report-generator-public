@@ -1,0 +1,54 @@
+Part Number,Category,Description,Display Name,Index
+IV3-G500CA,Sensor Head & Controller,Compact Standard FOV Model (Colour),Sensor Head,
+IV3-G500MA,Sensor Head & Controller,Compact Standard FOV Model (Monochrome),Sensor Head,
+IV3-G600CA,Sensor Head & Controller,Compact Wide FOV Model (Colour),Sensor Head,
+IV3-G600MA,Sensor Head & Controller,Compact Wide FOV Model (Monochrome),Sensor Head,
+IV3-G120,Sensor Head & Controller,Controller,Controller,10
+OP-88648,Sensor Head Cable,Sensor head cable (2 m),Sensor Cable (2m),"0,1"
+OP-88649,Sensor Head Cable,Sensor head cable (5 m),Sensor Cable (5m),"0,2"
+OP-88650,Sensor Head Cable,Sensor head cable (10 m),Sensor Cable (10m),"0,3"
+OP-88965,Sensor Head Cable,Sensor head cable (20 m),Sensor Cable (20m),"0,4"
+OP-88962,Sensor Head Cable,Hi-flex robotic cable (2 m),Robotic Cable (2m),"5,6"
+OP-88963,Sensor Head Cable,Hi-flex robotic cable (5 m),Robotic Cable (5m),"5,7"
+OP-88964,Sensor Head Cable,Hi-flex robotic cable (10 m),Robotic Cable (10m),"5,8"
+OP-89323,Sensor Head Cable,Hi-flex robotic cable (15 m),Robotic Cable (15m),"5,9"
+CA-SD16G,Other,SD card 16 GB,SD Card,"11,12"
+KV-M4G,Other,SD card 4 GB,SD Card,"11,13"
+OP-87907,Network Cable,Ethernet cable M12 4-pin-RJ45 (straight) (1 m),CP Ethernet Cable (straight-1m),"14,15,16"
+OP-87457,Network Cable,Ethernet cable M12 4-pin-RJ45 (straight) (2 m),CP Ethernet Cable (straight-2m),"14,15,17"
+OP-87458,Network Cable,Ethernet cable M12 4-pin-RJ45 (straight) (5 m),CP Ethernet Cable (straight-5m),"14,15,18"
+OP-87459,Network Cable,Ethernet cable M12 4-pin-RJ45 (straight) (10 m),CP Ethernet Cable (straight-10m),"14,15,19"
+OP-88042,Network Cable,Ethernet cable M12 4-pin-RJ45 (L-shaped) (1 m),CP Ethernet Cable (L-shaped-1m),"14,20,21"
+OP-88043,Network Cable,Ethernet cable M12 4-pin-RJ45 (L-shaped) (2 m),CP Ethernet Cable (L-shaped-2m),"14,20,22"
+OP-88044,Network Cable,Ethernet cable M12 4-pin-RJ45 (L-shaped) (5 m),CP Ethernet Cable (L-shaped-5m),"14,20,23"
+OP-88045,Network Cable,Ethernet cable M12 4-pin-RJ45 (L-shaped)(10 m),CP Ethernet Cable (L-shaped-10m),"14,20,24"
+OP-87443,Display Related,Display panel power cable (2 m),CP Cable (2m),"25,26"
+OP-87444,Display Related,Display panel power cable (5 m),CP Cable (5m),"25,27"
+OP-87445,Display Related,Display panel power cable (10 m),CP Cable (10m),"25,28"
+IV3-CP50,Display Related,Control panel,Control Panel,29
+OP-87950,Network Cable,LAN cable RJ45-RJ45 (1 m),LAN Cable (1m),"30,31"
+OP-87951,Network Cable,LAN cable RJ45-RJ45 (3 m),LAN Cable (3m),"30,32"
+OP-87952,Network Cable,LAN cable RJ45-RJ45 (5 m),LAN Cable (5m),"30,33"
+OP-87953,Network Cable,LAN cable RJ45-RJ45 (10 m),LAN Cable (10m),"30,34"
+IV3-H1,Other,IV3 software,PC Software,35
+DL-DN1,Communication Unit,DeviceNet communication unit,DeviceNet Comm Unit,36
+DL-CL1,Communication Unit,CC-Link V2 communication unit,CC-Link V2 Comm Unit,37
+DL-EC1A,Communication Unit,EtherCAT communication unit,EtherCAT Comm Unit,38
+DL-RS1A,Communication Unit,RS-232C communication unit,RS-232C Comm Unit,39
+DL-PD1,Communication Unit,PROFIBUS communication unit,PROFIBUS Comm Unit,40
+IV3-LG5C,Attachment,External Lighting Unit (for IV4-G500CA),External Lighting,"41,42"
+IV3-LG6C,Attachment,External Lighting Unit (for IV4-G600CA),External Lighting,"41,43"
+IV3-LG5M,Attachment,External Lighting Unit (for IV4-G500MA),External Lighting,"41,44"
+IV3-LG6M,Attachment,External Lighting Unit (for IV4-G600MA),External Lighting,"41,45"
+IV2-GD10,Attachment,Large Dome,Large Dome,52
+IV2-GD05,Attachment,Small Dome,Small Dome,53
+OP-88642,Attachment,Polarising filter for sensor head colour,Polariser (Colour),"46,47"
+OP-88643,Attachment,Polarising filter for sensor head monochrome,Polariser (Mono),"46,48"
+OP-88646,Attachment,Polarising filter for external light unit colour,Polariser (External Colour),"49,50"
+OP-88647,Attachment,Polarising filter for external light unit monochrome,Polariser (External Mono),"49,51"
+OP-87908,Mounting Bracket,Vertical mounting bracket (head only),Mounting Bracket,54
+OP-87909,Mounting Bracket,Rear mounting bracket (head only),Mounting Bracket,55
+OP-87910,Mounting Bracket,Adjustable bracket (head only),Mounting Bracket,56
+OP-88638,Mounting Bracket,2-axis adjustment mounting bracket (for external light unit),Mounting Bracket,57
+OP-88639,Mounting Bracket,Adjustable bracket (for external light unit),Mounting Bracket,58
+OP-88634,Mounting Bracket,Common mounting bracket (for external light unit),Mounting Bracket,59

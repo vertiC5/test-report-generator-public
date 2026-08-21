@@ -1,0 +1,40 @@
+Part Number,Description,Category,Display Name,Index
+IV3-500CA,Smart Camera Standard FOV Model (Colour),Smart Camera (built-in amplifier),Sensor Head,
+IV3-500MA,Smart Camera Standard FOV Model (Monochrome),Smart Camera (built-in amplifier),Sensor Head,
+IV3-600CA,Smart Camera Wide FOV Model (Colour),Smart Camera (built-in amplifier),Sensor Head,
+IV3-600MA,Smart Camera Wide FOV Model (Monochrome),Smart Camera (built-in amplifier),Sensor Head,
+OP-88654,Power supply cable 12 pin (2 m),Sensor Cables & Adapters,Sensor Power Supply,"0,1"
+OP-88655,Power supply cable 12 pin (5 m),Sensor Cables & Adapters,Sensor Power Supply,"0,2"
+OP-88656,Power supply cable 12 pin (10 m),Sensor Cables & Adapters,Sensor Power Supply,"0,3"
+OP-88631,Adapter for power supply (M12 A-Coded 4-pin),Sensor Cables & Adapters,Adapter,"4,5"
+OP-88632,Adapter for power supply (M12 L-Coded 5-pin),Sensor Cables & Adapters,Adapter,"4,6"
+OP-88633,Adapter for Ethernet (M12 D-Coded 4-pin),Sensor Cables & Adapters,Adapter,20
+OP-88651,Ethernet cable M12 - M12 (2 m),Network Cable,NULL,"7,8"
+OP-88652,Ethernet cable M12 - M12 (5 m),Network Cable,NULL,"7,9"
+OP-88653,Ethernet cable M12 - M12 (10 m),Network Cable,NULL,"7,10"
+OP-88835,Ethernet cable M12(X) 8-pin-RJ45 (2 m),Network Cable,NULL,"16,17"
+OP-88836,Ethernet cable M12(X) 8-pin-RJ45 (5 m),Network Cable,NULL,"16,18"
+OP-88837,Ethernet cable M12(X) 8-pin-RJ45 (10 m),Network Cable,NULL,"16,19"
+IV3-MSD8G,Micro SD card (8 GB),Other,SD Card,21
+IV3-H1,Software for PC connection,Other,NULL,22
+IV3-CP50,Control panel,Display,NULL,15
+OP-87443,Control panel power cable (2 m),Display,NULL,"11,12"
+OP-87444,Control panel power cable (5 m),Display,NULL,"11,13"
+OP-87445,Control panel power cable (10 m),Display,NULL,"11,14"
+IV3-L5C,External lighting unit for Standard colour,Attachment,External Lighting,"23,24,25"
+IV3-L5M,External lighting unit for Standard monochrome,Attachment,External Lighting,"23,24,26"
+IV3-L6C,External lighting unit for Wide FOV colour,Attachment,External Lighting,"23,24,27"
+IV3-L6M,External lighting unit for Wide FOV monochrome,Attachment,External Lighting,"23,24,28"
+OP-88640,Polarising filter for sensor head (colour),Attachment,Polariser (Colour),"23,29,30"
+OP-88641,Polarising filter for sensor head (monochrome),Attachment,Polariser (Mono),"23,29,31"
+OP-88644,Polarising filter for external light unit (colour),Attachment,Polariser (External Colour),"23,32,33"
+OP-88645,Polarising filter for external light unit (monochrome),Attachment,Polariser (External Mono),"23,32,34"
+IV3-GD10,Dome attachment for sensor head,Attachment,Dome,35
+OP-88635,2-axis adjustment mounting bracket,Mounting Bracket,NULL,"36,38"
+OP-88913,Adjustable bracket,Mounting Bracket,NULL,"36,39"
+OP-88634,Common mounting bracket,Mounting Bracket,NULL,"36,37"
+OP-88349,Wall-mounted adapter for IV3-CP50 (included),Display,NULL,"40,41"
+OP-88350,Control panel mounting adapter for IV4-CP70,Display,NULL,"40,42"
+OP-88351,Touch panel protective sheet,Display,NULL,"40,43"
+OP-88352,Stylus for IV3-CP50 (included),Display,NULL,"40,44"
+OP-87502,"USB memory device, 1GB",Other,NULL,"40,45"
